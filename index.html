@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ella's Worksheet Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Ella's Worksheet Generator</h1>
+    <p>Select a subject and difficulty to generate your own practice sheet!</p>
+  </header>
+  <section id="controls">
+    <label>Subject:
+      <select id="subject">
+        <option>Math</option>
+        <option>Spelling</option>
+        <option>Creative Writing</option>
+      </select>
+    </label>
+    <label>Difficulty:
+      <select id="difficulty">
+        <option>Easy</option>
+        <option>Medium</option>
+        <option>Hard</option>
+      </select>
+    </label>
+    <label>Number of Questions:
+      <input id="numQuestions" type="number" value="5" min="1" max="10">
+    </label>
+    <button onclick="generateWorksheet()">Generate Worksheet</button>
+  </section>
+  <main id="worksheet"></main>
+  <script src="script.js"></script>
+</body>
+</html>
